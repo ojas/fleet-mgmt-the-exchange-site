@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Asahi AJW — HTML &amp; CSS layout reference</title>
+  <link rel="stylesheet" href="../newspaper.css">
+  <!-- Study of https://www.asahi.com/ajw/ inspected 2026-12-03 US Central.
+       Original layout reconstructed from live DOM and computed CSS; no framework,
+       third-party scripts or copied stylesheet. News copy is original sample copy.
+       Source photos/logo remain external, belong to Asahi, and appear only here.
+       The rotating third-party ad is represented by its measured 300×600 slot.
+       The Gazette uses this same layout sheet with a few readable type overrides. -->
+  <style>
+    .reference-ad { width: 300px; height: 600px; background: #e6e7df; color: #4a5047; display: flex; flex-direction: column; justify-content: space-between; padding: 22px; font-family: Arial,sans-serif; }
+    .reference-ad strong { font-size: 56px; line-height: .95; letter-spacing: -.06em; }
+    .reference-ad small { font-size: 12px; }
+    .reference-ad p { font-size: 20px; }
+    .reference-note { padding: 16px 10px; font: 12px/1.5 Arial,sans-serif; border-top: 1px solid #dcdcd5; }
+    .home-icon { font-size: 15px; }
+    .ref-search { margin-left: 0; }
+    .header-inner { gap: 44px; }
+    @media(max-width:760px) { .reference-ad { max-width:100%; } }
+
+    .special-rows>li { display:grid; grid-template-columns:210px 1fr; min-height:123px; border-top:1px solid #ebebe4; }
+    .special-rows h3 { font:bold 14.72px/26.496px Georgia; margin:5px 0 8px; }
+    .special-rows h3 img { display:block; }
+    .special-rows article { margin:20px 0 2px; padding:10px 5px; }
+    .special-rows article img { width:80px; height:80px; object-fit:cover; float:right; margin-left:5px; }
+    .special-rows h4 { font:bold 15.2px/19.76px Georgia; margin:0 0 5px; }
+    .special-rows .date { font-size:12px; }
+    .bottom-ad { height:309px; margin-top:30px; }
+    .sidebar .summary { font-size:12.96px; }
+    @media(max-width:480px) { .special-rows>li { grid-template-columns:1fr; } }
+
+    .ref-videos>a { display:block; padding:10px 0; border-top:1px solid #ebebe4; }
+    .ref-videos img { width:300px; height:200px; object-fit:cover; display:block; }
+    .ref-videos h3 { font:bold 16px/1.3 Georgia; padding-top:8px; }
+    .ref-videos .date { font-size:12px; }
+    .ref-recommended li { min-height:105px; padding:10px 0; border-bottom:1px solid #ebebe4; }
+    .ref-recommended img { float:left; object-fit:cover; margin:0 10px 5px 0; }
+    .ref-recommended h3 { font:bold 14.4px/1.3 Georgia; margin-bottom:5px; }
+    .ref-recommended p { font:12px/1.4 Georgia; color:#5a5a53; }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="header-inner">
+    <h1 class="brand"><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/ajw/css/images/en_logo@2x.png" width="342" height="29" alt="The Asahi Shimbun | Asia &amp; Japan Watch"></a></h1>
+    <form class="search ref-search" action="https://www.asahi.com/ajw/search/results/" method="get"><input aria-label="Search Asahi" name="keywords"><button>Search</button></form>
+    <div class="header-tools"><a href="https://www.asahi.com/">Language</a><a href="https://twitter.com/ajwasahi" aria-label="Twitter">♥</a><a href="https://www.facebook.com/AJW.Asahi" aria-label="Facebook">f</a></div>
+  </div>
+  <div class="nav-band"><nav class="navigation" aria-label="Sections">
+    <a class="active" href="https://www.asahi.com/ajw/"><span class="home-icon">⌂</span> HOME</a><a href="https://www.asahi.com/ajw/new/">What’s New</a><a href="#national">National Report</a><a href="#politics">Politics</a><a href="#business">Business</a><a href="#world">Asia &amp; World ▾</a><a href="#science">Sci &amp; Tech</a><a href="#culture">Culture ▾</a><a href="#travel">Travel</a><a href="#sports">Sports</a><a href="#opinion">Opinion ▾</a><a href="#special">Special</a>
+  </nav></div>
+</header>
+<div class="sheet">
+  <div class="issue-line"><span>Friday, December 4, 2026</span><span>☀ TOKYO POP : 0%</span><span><b>USD/JPY</b> 160.86 &nbsp;<b>EUR/JPY</b> 173.87</span></div>
+  <div class="news-layout">
+    <main class="news-main" id="main">
+      <section class="front-page" aria-label="Top stories">
+        <div class="briefs">
+          <article class="story"><a class="story-link" href="https://www.asahi.com/ajw/"><span class="kicker">CHANGES UNDER REVIEW</span><h2>City council considers a new plan for the region’s public services</h2><time class="date" datetime="2026-12-03">December 3, 2026</time><p class="summary">Local representatives met on Thursday to discuss a proposal for public services, with residents requesting further information about the next stages of the review across the wider region.</p></a></article>
+          <article class="story"><a class="story-link" href="https://www.asahi.com/ajw/"><span class="kicker">ACROSS THE PREFECTURES</span><h2>10 councils join region’s shared service plan</h2><time class="date" datetime="2026-12-03">December 3, 2026</time><p class="summary">Organizers in several prefectures have announced a shared program to document local practices and bring their stories to a new generation of readers, with further events planned throughout the coming year. A new series of public meetings will follow the initial review this winter.</p></a></article>
+        </div>
+        <div class="lead-column">
+          <article class="story"><a class="story-link" href="https://www.asahi.com/ajw/"><figure class="main-photo"><img src="https://p.potaufeu.asahi.com/fa2c-p/picture/31645774/579dfd3ec2e356a0ca5d5722be46c965.jpg" width="420" height="280" alt="Retail interior — Asahi source photograph"></figure><span class="kicker">A CHANGING LANDSCAPE</span><h2>Retailers prepare for a new season as familiar stores look to the future</h2><time class="date" datetime="2026-12-04">December 4, 2026</time><p class="summary">Across Japan, familiar retail spaces are preparing for the holiday season as operators consider new approaches to their stores and the communities around them.</p></a></article>
+          <article class="story"><a class="story-link" href="https://www.asahi.com/ajw/"><span class="kicker">NOTES FROM THE CITY</span><h2>A WEEK IN OBSERVATIONS/<br>From our contributors</h2><time class="date" datetime="2026-12-04">December 4, 2026</time></a></article>
+        </div>
+      </section>
+      <div id="reference-sections"></div>
+    </main>
+    <aside class="sidebar">
+      <section class="reference-ad" aria-label="Measured advertisement slot"><small>ADVERTISEMENT · 300 × 600</small><strong>A place<br>for the<br>everyday.</strong><p>Reference advertising slot.<br>Creative varies on the source.</p></section>
+      <section><h2 class="section-heading">Trending Now</h2><div class="tabs"><span>Last 24 hours</span><span>Last 7 days</span></div><ol class="ranking"><li><a href="https://www.asahi.com/ajw/">Local communities look ahead to a changing winter season</a></li><li><a href="https://www.asahi.com/ajw/">Researchers share their latest findings with the public</a></li><li><a href="https://www.asahi.com/ajw/">New exhibition traces a century of everyday design</a></li><li><a href="https://www.asahi.com/ajw/">A fresh perspective on the streets we know so well</a></li><li><a href="https://www.asahi.com/ajw/">How a small idea found an audience around the world</a></li></ol></section>
+<section class="ref-videos"><h2 class="section-heading">Videos</h2><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/69a1-p/picture/31642448/a59b3a88cbf3d579817d87e2647e5332_300px.jpg" width="300" height="200" alt="Source photograph — Asahi" loading="lazy"><h3>Reports from across Japan: the people and places behind the news</h3><p class="date">December 3, 2026</p></a><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/8ec5-p/picture/31630660/73b26f5e8de4c26d1025315cf8053eee_300px.jpg" width="300" height="200" alt="Source photograph — Asahi" loading="lazy"><h3>Reports from across Japan: the people and places behind the news</h3><p class="date">December 3, 2026</p></a><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/d7ae-p/picture/27631232/67028091237b88d03d475098dffbd10b_300px.jpg" width="300" height="200" alt="Source photograph — Asahi" loading="lazy"><h3>Reports from across Japan: the people and places behind the news</h3><p class="date">December 3, 2026</p></a></section><section><h2 class="section-heading">Recommended</h2><ul class="ref-recommended"><li><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/1823-p/picture/28885739/e48c7314d37a7d5fbe13ce8826705aa7.jpg" width="100" height="65" alt="Source photograph — Asahi" loading="lazy"><h3>Music & Culture</h3><p>Explore the people and personal perspectives behind this continuing series of special reports.</p></a></li><li><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/9e20-p/picture/28252734/541860dfaa346e951f12716eb2643ad7.jpg" width="100" height="65" alt="Source photograph — Asahi" loading="lazy"><h3>Diplomatic Documents</h3><p>Explore the people and personal perspectives behind this continuing series of special reports.</p></a></li><li><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/85db-p/picture/27383821/1eb57ff204b7880550a35cd9eff2b84d.jpg" width="100" height="65" alt="Source photograph — Asahi" loading="lazy"><h3>First-hand Accounts</h3><p>Explore the people and personal perspectives behind this continuing series of special reports.</p></a></li><li><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/b0a3-p/picture/26812467/da82bba8ce177a752a1dd83ee1a38491.jpg" width="100" height="65" alt="Source photograph — Asahi" loading="lazy"><h3>The Everyday Table</h3><p>Explore the people and personal perspectives behind this continuing series of special reports.</p></a></li><li><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/d4c6-p/picture/28252540/a8a8c8ce9c1c502b685bd996ee06a8a5.jpg" width="100" height="65" alt="Source photograph — Asahi" loading="lazy"><h3>Personal Histories</h3><p>Explore the people and personal perspectives behind this continuing series of special reports.</p></a></li></ul></section><section><h2 class="section-heading">Learning English</h2><p>Asahi Weekly</p></section><section><h2 class="section-heading">Link</h2><a href="https://www.nytimes.com/">The New York Times</a></section>    </aside>
+  </div>
+  <p class="reference-note">Independent layout study. <a href="https://www.asahi.com/ajw/">Original: Asahi AJW</a>. Sample news text; source photography and masthead belong to Asahi. <a href="../index.html">View the FLEET MGMT GAZETTE adaptation</a>.</p>
+</div>
+<footer class="footer"><nav><a href="https://www.asahi.com/corporate/english/">About Us</a><a href="https://www.asahi.com/ajw/help/policy.html">Site Policy</a><a href="https://www.asahi.com/ajw/help/privacy.html">Privacy</a><a href="https://www.asahi.com/ajw/help/copyright.html">Copyright</a></nav><p>Layout reference only. Not affiliated with The Asahi Shimbun Company.</p></footer>
+<script>
+// Repeated sample sections keep the example compact; the top layout is plain HTML.
+const sections = [['national','National Report'],['politics','Politics'],['business','Business'],['world','Asia & World'],['science','Sci & Tech'],['culture','Culture'],['travel','Travel'],['sports','Sports'],['opinion','Opinion'],['special','Special']];
+const photos = [["69a1-p/picture/31642448/a59b3a88cbf3d579817d87e2647e5332_300px.jpg", "3792-p/picture/31641048/fc625a8374f29cab277b4374aa7ee35e_300px.jpg", "d7ae-p/picture/27631232/67028091237b88d03d475098dffbd10b_300px.jpg"], ["f755-p/picture/31635922/21dc35fca8137247bc3d7699f5ee1059_300px.jpg", "a9bd-p/picture/31631816/e80e1bb616f2d92d1c933e4c59a48c87_300px.jpg", "917e-p/picture/31614906/e0448ac3029b9eef863d6ac21f013304_300px.jpg"], ["d561-p/picture/31642917/c29d23697f949351343b29472a402659_300px.jpg", "f031-p/picture/31642436/0a857242b3ffc85e3a6cd968b41558c1_300px.jpg", "8589-p/picture/31641647/7445dedb00fe15091bf309115c9503c6_300px.jpg"], ["a7d5-p/picture/31643062/b4cb0ffd6c7b607d274778cce7ad0112_300px.jpg", "2531-p/picture/31641643/cfab4c295d9e33375770975c5b9138a2_300px.jpg", "87ab-p/picture/31641645/55101b5dda8136fbe8a74536cd8b5879_300px.jpg"], ["2aea-p/picture/31641051/9fb3d6560b1152d1cee2f22648c030f6_300px.jpg", "cf40-p/picture/31639409/3ad574aa0fbb040828b6aa619790c60c_300px.jpg", "a018-p/picture/31632632/79f1f55427736bb4d7476f37534dc41b_300px.jpg"], ["40b8-p/picture/31631540/9e976b614dc6246650b7fcc788d4737d_300px.jpg", "dd61-p/picture/31628709/97de13beeb0eb2cbf5392b14a2616183_300px.jpg", "5b7a-p/picture/31616248/52e7b9cc5d980bfe1e92c81184935eaf_300px.jpg"], ["f5f0-p/picture/31615239/9173ca8121b504e6d0fded8d65bd0237_300px.jpg", "e415-p/picture/31614905/8929848c94a3eb0bb28ee611bcbdf79f_300px.jpg", "51e1-p/picture/31600065/b8808c975a3b9a3768dbc7e037c104f5_300px.jpg"], ["8ec5-p/picture/31630660/73b26f5e8de4c26d1025315cf8053eee_300px.jpg", "3eb2-p/picture/31625873/617263a15f611bccd9b62d726de9e2ac_300px.jpg", "b76e-p/picture/31625163/3b1bcde68c2755e5decd36d3429e353f_300px.jpg"], ["953d-p/picture/31641050/0fa76688de8dc7124edf6ab777008cca_300px.jpg", "a5a5-p/picture/31634089/b781cddfac1f4e1582e8f7735bf69a33_300px.jpg", "b6d4-p/picture/31635919/dade324c7c16b189730d1eec48365106_300px.jpg"]];
+const headlines = ['A community finds new ways to tell the stories of its changing neighborhood','Local voices offer a fresh perspective on familiar events across the region','Looking ahead as new ideas take shape in towns and cities across Japan'];
+document.querySelector('#reference-sections').innerHTML = sections.slice(0,9).map(([id,title],row)=>`<section id="${id}"><h2 class="section-heading"><a href="https://www.asahi.com/ajw/">${title}</a></h2><div class="three-up">${headlines.map((text,i)=>`<a class="small-story" href="https://www.asahi.com/ajw/"><figure><img src="https://p.potaufeu.asahi.com/${photos[row][i]}" alt="Source photograph — Asahi" loading="lazy"></figure><h3>${text}</h3><p class="date">December 3, 2026</p></a>`).join('')}</div></section>`).join('');
+
+const specials = [["Nuclear Threat & Hibakusha", "43a9-p/picture/27763082/d5ce2b5d95b3e1699649b885ece64c07.jpg", "ff4b-p/picture/31606919/3edd7faccb79542e2b1014d2849b286e.jpg"], ["2011 Disaster", "aa22-p/picture/26674252/8657a5c6df47581bd252e70a45fe9ba6.jpg", "1a60-p/picture/31423689/4800fdae9e72c6ecd7f2aef83230eea5.jpg"], ["TOKYO2020", "a07d-p/picture/18444434/e5e79279cddfaaaca00bd8e2b7fd6138.png", "f1bb-p/picture/29262242/82f5d51d38bec929c33e44ebb553ca11.jpg"], ["SDGs", "71ed-p/picture/18444502/d537facfe76d27a2f9efb852406e83c3.jpg", "1d63-p/picture/28485639/9e550eff809dafd2641a27d05d2f6ea4.jpg"], ["Gohan Lab", "0b7c-p/picture/21271941/24cea2112655b9a37f9810fe6c985e33.jpg", "a21d-p/picture/26758891/e2ad518ebfd17448989f55e0f41c6f4a.jpg"], ["Asahi Haikuist Network", "c19a-p/picture/18444523/3b5296ed85edf53fbc286b3d2fef642b.jpg", "1410-p/picture/31582235/e829547147229c1fa1b45eea5d536710.jpg"], ["Chasing Haruki Murakami", "625c-p/picture/18444538/d00a641894abbaece4349ce30da3b64d.jpg", "8604-p/picture/30773203/dd2548926c842ed89fdf1f2fa6dfc2c2.jpg"], ["360\u00b0 Lives", "2ccf-p/picture/18444601/c63ffee697455a7bf331265e2f25519f.png", "d595-p/picture/26956273/f1f0b3327cc9ca816165ceb75786d4b7.jpg"]];
+document.querySelector('#reference-sections').insertAdjacentHTML('beforeend', `<section id="special"><h2 class="section-heading"><a href="https://www.asahi.com/ajw/special/">Special</a></h2><ul class="special-rows">${specials.map(([label,banner,photo])=>`<li><h3><a href="https://www.asahi.com/ajw/special/"><span>${label}</span><img src="https://p.potaufeu.asahi.com/${banner}" width="198" height="75" alt="${label}" loading="lazy"></a></h3><article><a href="https://www.asahi.com/ajw/"><img src="https://p.potaufeu.asahi.com/${photo}" alt="Asahi source photograph" loading="lazy"><h4>Perspectives and personal stories from a changing world, in this special report</h4><p class="date">December 3, 2026</p></a></article></li>`).join('')}</ul></section><div class="bottom-ad" aria-label="Bottom advertisement slot"></div>`);
+</script>
+</body>
+</html>

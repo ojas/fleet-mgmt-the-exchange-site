@@ -1,0 +1,61 @@
+/* Two newspaper advertising treatments. Text stays HTML; artwork stays SVG. */
+body { background: #d0cbbd; color: #24231d; }
+.full-plate { width: min(100%,1040px); margin: 20px auto; padding: 24px 30px; background: #f6f3e8; }
+.plate-meta { display:flex; justify-content:space-between; gap:15px; border-bottom:1px solid #858273; padding-bottom:10px; font:11px/1.4 var(--sans); letter-spacing:.09em; }
+.surplus-head { text-align:center; padding:24px 0; border-bottom:3px double var(--ink); }
+.surplus-head>p:first-child { font:bold 12px var(--sans); letter-spacing:.1em; }
+.surplus-head h1 { font:900 clamp(60px,15vw,156px)/.95 'Times New Roman',serif; letter-spacing:-.07em; }
+.whole-collection { font:27px/1.2 var(--sans); letter-spacing:.06em; margin-top:12px; }
+.plate-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-left:1px solid #8f8b7c; margin-top:16px; }
+.plate-item { display:flex; flex-direction:column; min-width:0; padding:14px; border-right:1px solid #8f8b7c; border-bottom:1px solid #8f8b7c; }
+.item-category { font:bold 10px/1.3 var(--sans); letter-spacing:.03em; color:#6a675d; }
+.plate-item h2 { font:bold 25px/1.08 var(--serif); margin:6px 0; }
+.plate-item img { display:block; width:100%; height:160px; object-fit:contain; filter:grayscale(1); mix-blend-mode:multiply; margin:6px 0 12px; }
+.plate-item p { font:14px/1.5 var(--serif); margin-bottom:12px; }
+.plate-price { display:flex; gap:8px; justify-content:space-between; align-items:baseline; margin-top:auto; }
+.plate-price strong { font:bold 33px/1.1 var(--serif); }
+.plate-price small { font:14px var(--sans); }
+.plate-price a { font:bold 12px var(--sans); text-decoration:underline; }
+.cheers { text-align:center; padding:30px 20px; border-bottom:3px double var(--ink); }
+.cheers h2 { font:bold 29px/1.1 var(--sans); letter-spacing:-.04em; margin-bottom:15px; }
+.cheers p { max-width:760px; margin:10px auto; font-size:16px; }
+.plate-footer { display:flex; gap:20px; align-items:center; justify-content:space-between; padding:20px 0; }
+.plate-footer>b { font:bold 58px/.95 'Times New Roman',serif; letter-spacing:-.04em; }
+.plate-footer>span { text-align:right; font:15px/1.6 var(--sans); }
+.plate-note { text-align:center; color:#686457; font:11px/1.5 var(--sans); }
+.plate-tools { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:20px; }
+.plate-tools a,.plate-tools button { border:1px solid #817e70; background:transparent; color:inherit; padding:9px 12px; font:bold 12px/1.4 var(--sans); }
+.winter-poster { border:1px solid #817e70; padding:16px 30px 30px; margin-top:22px; text-align:center; }
+.winter-poster-head { display:flex; justify-content:space-between; padding-bottom:14px; border-bottom:1px solid #817e70; color:#6e292b; font:bold 12px var(--sans); letter-spacing:.12em; }
+.winter-announcement { font:11px var(--sans); letter-spacing:.2em; margin-top:40px; }
+.winter-poster h1 { font:clamp(66px,16vw,172px)/.84 'Times New Roman',serif; letter-spacing:-.065em; margin:28px 0 18px; font-weight:400; }
+.winter-poster h1 span,.winter-poster h1 i { display:block; }
+.winter-poster h1 i { font-weight:400; padding-top:6px; }
+.winter-device { display:flex; align-items:center; justify-content:space-around; color:#777060; margin:25px auto 0; max-width:700px; }
+.winter-device svg { width:150px; height:80px; }
+.winter-device span { font-size:30px; }
+.bouldin { font:13px var(--sans); letter-spacing:.45em; margin-top:22px; }
+.winter-invitation { font:33px/1.3 var(--serif); margin:30px 0 42px; }
+.winter-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; text-align:left; border-block:1px solid #9e9888; padding:20px 0; }
+.winter-facts h2 { font:bold 11px/1.3 var(--sans); letter-spacing:.08em; margin-bottom:10px; }
+.winter-facts p { font-size:15px; line-height:1.5; }
+.winter-details { max-width:700px; margin:24px auto; }
+.winter-details p { margin:10px 0; font-size:16px; }
+.winter-details a { display:inline-block; margin-top:15px; font:italic 23px var(--serif); text-decoration:underline; text-underline-offset:4px; }
+.winter-signature { font:bold 58px/1.1 'Times New Roman',serif; letter-spacing:-.04em; margin-top:30px; }
+.winter-signature span { display:block; margin-top:10px; font:10px var(--sans); letter-spacing:.16em; }
+@media(max-width:700px) {
+ .full-plate { padding:18px 14px; margin:0 auto; }.plate-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }.plate-item { padding:12px; }.plate-item h2 { font-size:22px; }.plate-item img { height:135px; }.plate-price { flex-wrap:wrap; }.plate-price strong { font-size:29px; }
+ .whole-collection { font-size:18px; }.plate-footer>b { font-size:38px; }.plate-footer>span { font-size:12px; }
+ .winter-poster { padding:12px 18px 22px; }.winter-facts { grid-template-columns:1fr 1fr; }.winter-invitation { font-size:26px; }.winter-signature { font-size:44px; }
+}
+@media(max-width:380px) { .plate-item { padding:9px; }.plate-item h2 { font-size:20px; }.plate-price strong { font-size:25px; }.plate-footer { display:block; }.plate-footer>span { display:block; text-align:left; margin-top:10px; }.plate-meta { font-size:9px; }.winter-invitation { font-size:23px; } }
+@media print {
+ @page { size: A4; margin: 10mm; }
+ body { background:white; }.full-plate { width:100%; margin:0; padding:0; background:white; }.plate-tools { display:none; }.plate-meta { font-size:9px; }
+ .surplus-head { padding:10px 0; }.surplus-head h1 { font-size:92px; }.whole-collection { font-size:19px; }.plate-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ .plate-item { padding:8px; break-inside:avoid; }.plate-item h2 { font-size:19px; }.plate-item img { height:80px; margin:0 0 5px; }.plate-item p { font-size:11px; }.plate-price strong { font-size:24px; }.item-category { font-size:8px; }
+ .cheers { padding:12px; }.cheers h2 { font-size:20px; }.cheers p { font-size:12px; }.plate-footer { padding:12px 0; }.plate-footer>b { font-size:38px; }
+ .winter-poster { padding:12px 20px; margin-top:12px; }.winter-poster h1 { font-size:126px; }.winter-announcement { margin-top:25px; }.winter-invitation { margin:20px 0 28px; }.winter-facts p { font-size:13px; }.winter-details p { font-size:13px; }.winter-signature { font-size:46px; }
+ * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+}

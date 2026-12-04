@@ -1,17 +1,27 @@
-# FLEET MGMT / Surplus & Wanted
+# FLEET MGMT GAZETTE
 
-A static, magazine-inspired classified advertising site. December 2026 is Volume I, No. 01.
+**All the news that’s fit to liquidate.** Surplus & Wanted, Volume I, No. 01 — December 2026.
 
-## Local preview
+A buildless newspaper for a deliberately selected public inventory. Asahi AJW supplies the web-native newspaper structure; sparse department-store advertising and illustrated retail circulars supply the two advertisement treatments. All prices, terms and wanted notices carry forward the approved public snapshot.
 
-Run `python3 -m http.server 8000` from the repository and open http://localhost:8000. No build or dependencies. Import into Vercel with Framework Preset **Other**, no build command, root directory `.` and default output directory.
+## Run and publish
 
-## Publishing workflow
+Run `python3 -m http.server 8000` and open http://localhost:8000. No dependencies, build step, fonts, or framework. Vercel serves the repository root with Framework Preset **Other**, no build command, and default output directory. The connected main branch publishes to https://fm-exchange.vercel.app/.
 
-The private inventory register is authoritative; this repository is an intentionally curated public snapshot, not a mirror. Update the private register regularly. When asked to publish, compare against its latest records, select public-safe listings and images, verify prices and availability, update the issue date as appropriate, and review the change before merging. Never copy private notes, group links, financial records, or unrelated inventory into this repository. No automatic synchronization or deployment credentials are required.
+## Files
 
-`index.html` contains the editorial layout, `style.css` the presentation and print styles, and `listings.js` the listing details and interactions. Update both the visible card and corresponding listing record when editing an ad. Property photos are supplied by the owner; other illustrations are explicitly placeholders. Prices are asking prices, not realized proceeds. Inquiries route directly to desk@ojas.net, with listing-specific email subjects.
+- `index.html`: newspaper, front-page headlines, classifieds, listing dialog, and section navigation.
+- `newspaper.css`: small shared layout sheet, reconstructed from Asahi's live DOM and computed CSS.
+- `style.css`: Gazette type adjustments, sparse sidebar advertisement, illustrated inventory circular, responsive and print rules.
+- `listings.js`: the approved public listing records, dialogs, search, copy, and print behavior.
+- `assets/`: owner-supplied property photography and individually editable SVG illustrations. Photographs previously embedded as base64 now have ordinary cacheable URLs.
+- `winter-residency.html`, `excess-inventory.html`, `plates.css`: two full-page, printable advertisements. Typography is HTML to wrap naturally; illustrations are SVG. No fixed SVG text coordinates.
+- `examples/ref-asahi.html`: independent Asahi layout reference. See `examples/README.md` for measurements, attribution, and fidelity boundaries.
 
-## Special plates
+## Editorial workflow
 
-`winter-residency.html` and `excess-inventory.html` are standalone, printable HTML pages with editable inline SVG artwork. Both are linked from the issue page. When publishing an updated issue, reconcile their duplicated listing copy and prices against the approved inventory snapshot. Artwork is illustrative. Both plates include direct email inquiries.
+The private inventory register is authoritative; this repository is an intentionally curated public snapshot, not a mirror. Update the private register regularly. When asked to publish, compare against its latest records, select public-safe listings and images, verify prices and availability, update the issue date as appropriate, and review the change before merging. Never copy private notes, group links, financial records, or unrelated inventory into this repository. No automatic inventory synchronization or deployment credentials are required.
+
+When editing an ad, update its record in `listings.js`, visible copy in `index.html`, and corresponding full-page plate. The seven furnishings/household asking prices sum to $5,230. This total excludes rent, the unpriced Tacoma and wanted cars. Availability is subject to confirmation. The Tacoma remains a soft sell; no price is implied. All inquiries use `desk@ojas.net` with listing-specific subjects.
+
+Property photography is supplied by the owner. SVGs are illustrative sketches, never actual-item photographs. Asahi branding and external source photography appear only in the clearly labeled, noindex reference example; the Gazette has no third-party asset dependencies.
