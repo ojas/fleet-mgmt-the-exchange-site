@@ -25,3 +25,7 @@ The private inventory register is authoritative; this repository is an intention
 When editing an ad, update its record in `listings.js`, visible copy in `index.html`, and corresponding full-page plate. The seven furnishings/household asking prices sum to $5,230. This total excludes rent, the unpriced Tacoma and wanted cars. Availability is subject to confirmation. The Tacoma remains a soft sell; no price is implied. All inquiries use `desk@ojas.net` with listing-specific subjects.
 
 Property photography is supplied by the owner. SVGs are illustrative sketches, never actual-item photographs. Asahi branding and external source photography appear only in the clearly labeled, noindex reference example; the Gazette has no third-party asset dependencies.
+
+## Catalog Press
+
+See [catalog-press/README.md](catalog-press/README.md) for the reusable catalog workshop, design references, and first photographic furnishings spread. The gallery is linked from Gazette navigation. Generated HTML is checked in; the existing Vercel deployment remains buildless.

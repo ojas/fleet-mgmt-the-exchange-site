@@ -1,0 +1,39 @@
+{
+  "title": "A Roomful of Possibilities",
+  "subtitle": "Useful things, thoughtfully arranged.",
+  "edition": "December 2026",
+  "items": [
+    {
+      "id": "sofa",
+      "number": 1,
+      "copy": "Off-white three-cushion vintage sofa with gently tapered arms and slim dark legs.",
+      "photo": "sofa"
+    },
+    {
+      "id": "table",
+      "number": 2,
+      "copy": "Dark, square industrial coffee table with riveted detailing and broad curved legs.",
+      "photo": "table"
+    },
+    {
+      "id": "eames",
+      "number": 3
+    },
+    {
+      "id": "kallax",
+      "number": 4
+    },
+    {
+      "id": "cart",
+      "number": 5
+    },
+    {
+      "id": "smallcart",
+      "number": 6
+    },
+    {
+      "id": "bed",
+      "number": 7
+    }
+  ]
+}
