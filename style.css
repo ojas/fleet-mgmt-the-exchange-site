@@ -171,3 +171,6 @@ dialog::backdrop { background: #1119; }
 .research-link{font:700 11px/1.3 var(--sans)}
 @media(max-width:600px){.enterprise-story{grid-template-columns:1fr}.enterprise-art{max-width:380px}.enterprise-copy{columns:1}.enterprise-offers{grid-template-columns:1fr}.enterprise-offers>div+div{border-left:0;border-top:1px solid var(--rule);padding:9px 0 0}.research-grid{grid-template-columns:1fr}}
 @media print{.enterprise-feature{break-inside:auto}.enterprise-ad,.research-grid article{break-inside:avoid}}
+
+/* Text-first property notices and source links. */
+.property-sale-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 24px}.property-sale-item{border:1px solid var(--rule);padding:14px}.property-sale-item h3{font:700 24px/1.15 var(--serif);margin:8px 0}.property-sale-item p{font:14px/1.45 var(--serif);margin:8px 0 14px}.listing-links{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0;font:13px var(--sans)}@media(max-width:600px){.property-sale-grid{grid-template-columns:1fr}}@media print{.property-sale-item{break-inside:avoid}}

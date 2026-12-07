@@ -13,7 +13,8 @@ Run `python3 -m http.server 8000` and open http://localhost:8000. No dependencie
 - `index.html`: newspaper, front-page headlines, classifieds, listing dialog, and section navigation.
 - `newspaper.css`: small shared layout sheet, reconstructed from Asahi's live DOM and computed CSS.
 - `style.css`: Gazette type adjustments, sparse sidebar advertisement, illustrated inventory circular, responsive and print rules.
-- `listings.js`: the approved public listing records, dialogs, search, copy, and print behavior.
+- `approved-copy/`: per-item public copy, facts and provenance; `publish-classifieds.mjs` regenerates public listing surfaces.
+- `listings.js`: the generated approved public listing records, dialogs, search, copy, and print behavior.
 - `assets/`: owner-supplied property photography and individually editable SVG illustrations. Photographs previously embedded as base64 now have ordinary cacheable URLs.
 - `winter-residency.html`, `excess-inventory.html`, `plates.css`: two full-page, printable advertisements. Typography is HTML to wrap naturally; illustrations are SVG. No fixed SVG text coordinates.
 - `examples/ref-asahi.html`: independent Asahi layout reference. See `examples/README.md` for measurements, attribution, and fidelity boundaries.
@@ -22,7 +23,7 @@ Run `python3 -m http.server 8000` and open http://localhost:8000. No dependencie
 
 The private inventory register is authoritative; this repository is an intentionally curated public snapshot, not a mirror. Update the private register regularly. When asked to publish, compare against its latest records, select public-safe listings and images, verify prices and availability, update the issue date as appropriate, and review the change before merging. Never copy private notes, group links, financial records, or unrelated inventory into this repository. No automatic inventory synchronization or deployment credentials are required.
 
-When editing an ad, update its record in `listings.js`, visible copy in `index.html`, and corresponding full-page plate. The seven furnishings/household asking prices sum to $5,230. This total excludes rent, the unpriced Tacoma and wanted cars. Availability is subject to confirmation. The Tacoma remains a soft sell; no price is implied. All inquiries use `desk@ojas.net` with listing-specific subjects.
+Edit the per-item Markdown records in [approved-copy/](approved-copy/README.md), then run `node publish-classifieds.mjs` and review the generated static pages. The seven furnishings/household asking prices total $6,960 in the current public-source snapshot. This excludes rent, property sales, Tacoma and wanted cars. Availability is subject to confirmation. All inquiries use `desk@ojas.net` with listing-specific subjects.
 
 Property photography is supplied by the owner. SVGs are illustrative sketches, never actual-item photographs. Asahi branding and external source photography appear only in the clearly labeled, noindex reference example; the Gazette has no third-party asset dependencies.
 

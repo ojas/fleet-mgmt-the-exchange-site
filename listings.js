@@ -4,60 +4,76 @@ const records = {
     "cat": "lease",
     "label": "PROPERTY / FOR LEASE",
     "title": "Austin, Texas",
-    "sub": "Bouldin Creek \u00b7 78704",
+    "sub": "Bouldin Creek · 78704",
     "price": "$2,500",
     "unit": "/ MONTH",
-    "desc": "A private bedroom with skyline views, dedicated full bath and attached covered parking in a three-story modern townhome.",
-    "details": "1,700 sq. ft. end unit with abundant natural light, private backyard, balcony, 600 sq. ft. rooftop terrace, beverage station, firepit and downtown skyline views. LEED Gold, solar, pool, hot tub and community garden. Shared kitchen, living room, den/office and additional bath. Utilities, in-unit laundry and 1Gbps+ Google Fiber included. Available January 1, 2027 for 1\u20133 months; earlier move-in or longer term considered. Seeking a respectful, self-sufficient housemate. First advertised November 29, 2026; availability subject to confirmation.",
     "status": "LISTED NOV. 29",
-    "image": "assets/sv-collage.jpg"
+    "image": "assets/sv-collage.jpg",
+    "desc": "A private bedroom with skyline views, dedicated full bath and attached covered parking in a three-story modern townhome.",
+    "details": "1,700 sq. ft. end unit with abundant natural light, private backyard, balcony, 600 sq. ft. rooftop terrace, beverage station, firepit and downtown skyline views. LEED Gold, solar, pool, hot tub and community garden. Shared kitchen, living room, den/office and additional bath. Utilities, in-unit laundry and 1Gbps+ Google Fiber included. Available January 1, 2027 for 1–3 months; earlier move-in or longer term considered. Seeking a respectful, self-sufficient housemate. First advertised November 29, 2026; availability subject to confirmation.",
+    "catalogCopy": "Private bedroom, dedicated bath and covered parking in Bouldin Creek.",
+    "circularCopy": "Bouldin Creek. Bedroom, bath, covered parking; utilities included. January 1, 2027."
   },
   "s2000": {
     "id": "s2000",
     "cat": "wanted",
     "label": "WANTED / 01",
     "title": "Honda S2000",
-    "sub": "2000\u20132003 \u00b7 AP1",
+    "sub": "2000–2003 · AP1",
     "price": "WANTED",
-    "desc": "Grand Prix White NH565 or Spa Yellow Pearl Y52P. Original condition, up to 70,000 miles.",
-    "details": "Seeking an original-condition 2000\u20132003 AP1 Honda S2000, in Grand Prix White (NH565) or Spa Yellow Pearl (Y52P), with no more than 70,000 miles. No purchase price established.",
     "art": "roadster",
-    "illustration": "assets/s2000.svg"
+    "illustration": "assets/s2000.svg",
+    "desc": "Grand Prix White NH565 or Spa Yellow Pearl Y52P. Original condition, up to 70,000 miles.",
+    "details": "Seeking an original-condition 2000–2003 AP1 Honda S2000, in Grand Prix White (NH565) or Spa Yellow Pearl (Y52P), with no more than 70,000 miles. No purchase price established.",
+    "catalogCopy": "Grand Prix White NH565 or Spa Yellow Pearl Y52P. Original condition, up to 70,000 miles.",
+    "circularCopy": "Seeking 2000–2003 AP1, original condition, up to 70K miles. Grand Prix White NH565 or Spa Yellow Pearl Y52P."
   },
   "stagea": {
     "id": "stagea",
     "cat": "wanted",
     "label": "WANTED / 02",
     "title": "Nissan Stagea",
-    "sub": "1997\u20132001 \u00b7 260RS",
+    "sub": "1997–2001 · 260RS",
     "price": "WANTED",
-    "desc": "Original condition preferred. Tasteful modifications considered.",
-    "details": "Seeking a 1997\u20132001 Nissan Stagea 260RS. Original condition preferred; tasteful modifications considered. No purchase price established.",
     "art": "wagon",
-    "illustration": "assets/stagea.svg"
+    "illustration": "assets/stagea.svg",
+    "desc": "Original condition preferred. Tasteful modifications considered.",
+    "details": "Seeking a 1997–2001 Nissan Stagea 260RS. Original condition preferred; tasteful modifications considered. No purchase price established.",
+    "catalogCopy": "Original condition preferred. Tasteful modifications considered.",
+    "circularCopy": "Seeking 1997–2001 260RS. Original preferred; tasteful modifications considered."
   },
   "tacoma": {
     "id": "tacoma",
     "cat": "sell",
-    "label": "MOTORING / SOFT SELL",
+    "label": "MOTORING / FOR SALE",
     "title": "Toyota Tacoma",
-    "sub": "2005 \u00b7 PreRunner",
-    "price": "INQUIRE",
-    "desc": "Available for consideration. Price and specifications to be established.",
-    "details": "Soft sell only; no asking price, mileage, condition report or public listing confirmed by the owner.",
+    "sub": "2005 · PreRunner",
+    "price": "$10,950",
     "art": "truck",
-    "illustration": "assets/tacoma.svg"
+    "illustration": "assets/tacoma.svg",
+    "desc": "2005 PreRunner 2WD V6, 215,000 miles. Towing package, Pioneer Bluetooth radio and bronze alloy wheels.",
+    "details": "2005 Toyota Tacoma pickup, PreRunner 2WD V6, 215,000 miles as stated in the supplied listing. Owner describes everything as working. Towing package, Bluetooth Pioneer radio, aftermarket bronze alloy wheels and upsized tires. Mileage, condition and availability subject to confirmation.",
+    "catalogCopy": "2005 PreRunner 2WD V6, 215,000 miles. Towing package, Pioneer Bluetooth radio and bronze alloy wheels.",
+    "circularCopy": "2005 PreRunner 2WD V6. 215,000 miles as listed; towing package, Bluetooth and bronze alloys."
   },
   "eames": {
     "id": "eames",
     "cat": "sell",
     "label": "FURNISHINGS / 01",
-    "title": "Eames recliner",
-    "price": "$3,000",
-    "desc": "From the furnishings inventory.",
-    "details": "Asking $3,000. Exact model, finish, condition and photographs not yet recorded. Availability subject to confirmation.",
+    "title": "Eames lounge chair",
+    "price": "$4,500",
     "art": "chair",
-    "illustration": "assets/eames.svg"
+    "illustration": "assets/eames.svg",
+    "links": [
+      {
+        "label": "Facebook Marketplace",
+        "url": "https://www.facebook.com/marketplace/item/828359230299383/"
+      }
+    ],
+    "desc": "Genuine Herman Miller 670, Brazilian rosewood, c. 1960s. Chair only; no ottoman.",
+    "details": "Genuine Herman Miller 670, Brazilian rosewood, circa 1960s. Handsome matched-grain shells, black upholstery and aluminum base. Recently restored; excellent usable condition, as described by the owner. Chair only, no ottoman. Serious inquiries.",
+    "catalogCopy": "Herman Miller 670, c. 1960s, Brazilian rosewood and black upholstery. Recently restored. Chair only.",
+    "circularCopy": "The genuine article: Herman Miller 670 in Brazilian rosewood. Chair only, no ottoman."
   },
   "sofa": {
     "id": "sofa",
@@ -65,10 +81,12 @@ const records = {
     "label": "FURNISHINGS / 02",
     "title": "Vintage sofa",
     "price": "$500",
-    "desc": "Vintage seating. Details on request.",
-    "details": "Asking $500. Dimensions, upholstery, condition and photographs not yet recorded. Availability subject to confirmation.",
     "art": "sofa",
-    "illustration": "assets/sofa.svg"
+    "illustration": "assets/sofa.svg",
+    "desc": "Off-white three-cushion vintage sofa.",
+    "details": "Off-white three-cushion sofa with gently tapered arms and slim dark legs, as shown in the owner-supplied photos. Dimensions and upholstery material not specified.",
+    "catalogCopy": "Off-white three-cushion vintage sofa with gently tapered arms and slim dark legs.",
+    "circularCopy": "One inviting piece. Off-white vintage seating."
   },
   "table": {
     "id": "table",
@@ -76,10 +94,22 @@ const records = {
     "label": "FURNISHINGS / 03",
     "title": "Industrial coffee table",
     "price": "$1,750",
-    "desc": "Industrial-style occasional table.",
-    "details": "Asking $1,750. See the original Craigslist advertisement for additional product information. Availability subject to confirmation.",
     "art": "table",
-    "illustration": "assets/table.svg"
+    "illustration": "assets/table.svg",
+    "links": [
+      {
+        "label": "Craigslist",
+        "url": "https://www.craigslist.org/view/d/austin-industrial-riveted-steel-coffee/k9daCx2MNFtBPgHdUdaZ7x"
+      },
+      {
+        "label": "Facebook Marketplace",
+        "url": "https://www.facebook.com/marketplace/item/38016077094704947/"
+      }
+    ],
+    "desc": "Massive riveted steel table. 40 × 60 × 18 in.; approximately 250 lbs.",
+    "details": "Fabricated from 3/8-inch steel plate with drop-forged rivets. Commissioned approximately 20 years ago; light residential use and handsome natural patina. Measures 40 × 60 × 18 inches and weighs approximately 250 lbs. Unapologetically overbuilt: no veneer, hollow sections or faux-industrial finishes. Bridge-age, naval and machine-age character. Ideal for a loft, studio, gallery or listening room.",
+    "catalogCopy": "Riveted 3/8-inch steel plate, 40 × 60 × 18 in., approx. 250 lbs. Natural patina.",
+    "circularCopy": "Unapologetically overbuilt. 3/8-inch steel plate, drop-forged rivets, 40 × 60 × 18 in.; approx. 250 lbs."
   },
   "kallax": {
     "id": "kallax",
@@ -87,10 +117,12 @@ const records = {
     "label": "HOUSEHOLD / 01",
     "title": "IKEA KALLAX",
     "price": "$70",
-    "desc": "Storage / shelving.",
-    "details": "Asking $70. Size, color, condition and photographs not yet recorded. Availability subject to confirmation.",
     "art": "shelf",
-    "illustration": "assets/kallax.svg"
+    "illustration": "assets/kallax.svg",
+    "desc": "IKEA KALLAX 3 × 4 storage / shelving.",
+    "details": "IKEA KALLAX shelving, 3 × 4 configuration. Color and condition not specified.",
+    "catalogCopy": "3 × 4 storage and shelving.",
+    "circularCopy": "Useful square storage. 3 × 4 configuration."
   },
   "bed": {
     "id": "bed",
@@ -98,21 +130,25 @@ const records = {
     "label": "HOUSEHOLD / 02",
     "title": "Twin mattress & frame",
     "price": "$70",
-    "desc": "Twin bedding and frame.",
-    "details": "Asking $70. Condition, details and photographs not yet recorded. Availability subject to confirmation.",
     "art": "bed",
-    "illustration": "assets/bed.svg"
+    "illustration": "assets/bed.svg",
+    "desc": "Twin mattress and frame.",
+    "details": "Twin mattress and frame. Condition, dimensions beyond twin size, and other details not specified.",
+    "catalogCopy": "Twin mattress and frame.",
+    "circularCopy": "Guest room basic: twin mattress and frame."
   },
   "cart": {
     "id": "cart",
     "cat": "sell",
     "label": "HOUSEHOLD / 03",
     "title": "IKEA white cart",
-    "price": "$70",
-    "desc": "White utility cart.",
-    "details": "Asking $70. Exact model, condition and photographs not yet recorded. Availability subject to confirmation.",
+    "price": "$50",
     "art": "cart",
-    "illustration": "assets/cart.svg"
+    "illustration": "assets/cart.svg",
+    "desc": "IKEA rolling utility cart.",
+    "details": "IKEA rolling cart; exact model and condition not specified.",
+    "catalogCopy": "Rolling utility cart.",
+    "circularCopy": "Rolling utility cart for the home or workshop."
   },
   "smallcart": {
     "id": "smallcart",
@@ -120,10 +156,38 @@ const records = {
     "label": "HOUSEHOLD / 04",
     "title": "IKEA small white cart",
     "price": "$20",
-    "desc": "Small white utility cart.",
-    "details": "Asking $20. Exact model, condition and photographs not yet recorded. Availability subject to confirmation.",
     "art": "smallcart",
-    "illustration": "assets/smallcart.svg"
+    "illustration": "assets/smallcart.svg",
+    "desc": "Small white IKEA cart.",
+    "details": "Small white IKEA cart; exact model and condition not specified.",
+    "catalogCopy": "Compact white utility cart.",
+    "circularCopy": "Minor footprint, major helpfulness."
+  },
+  "sv-sale": {
+    "id": "sv-sale",
+    "cat": "sell",
+    "label": "PROPERTY / FOR SALE",
+    "title": "Modern three-story Austin townhome",
+    "sub": "Bouldin Creek · Austin, Texas",
+    "price": "$1,250,000",
+    "image": "assets/sv-collage.jpg",
+    "imageAlt": "Property photographs supplied by the owner",
+    "desc": "1,700 sq. ft. · 2 bedrooms · 3½ baths · study · 600 sq. ft. private rooftop terrace.",
+    "details": "Modern three-story townhome-style condo with two bedrooms, three and a half baths and a study. Approximately 1,700 sq. ft., plus a 600 sq. ft. private rooftop terrace with wet bar and skyline views. Energy-efficient construction, solar panels, modern kitchen, natural light, mature trees, community pool and hot tub, one enclosed garage, one covered parking space and a peaceful backyard. Asking price carried over from the supplied public listing; current availability and sale terms subject to confirmation.",
+    "catalogCopy": "Modern Austin townhome with a private skyline terrace.",
+    "circularCopy": "Modern Austin townhome: 2 bedrooms, 3½ baths, study and rooftop terrace."
+  },
+  "homestead": {
+    "id": "homestead",
+    "cat": "sell",
+    "label": "PROPERTY / FOR SALE",
+    "title": "Homestead in the Heart of Old South Austin",
+    "sub": "Austin · 78745",
+    "price": "$850,000",
+    "desc": "Rare 0.7-acre lot, 1950s ranch-style home, 3 bedrooms and 2 baths, plus rental/in-law suite and two bonus structures.",
+    "details": "Approximately 1,500 sq. ft. ranch-style home with hardwood floors and large walk-in closets. Garage converted to a rental/in-law suite. Mature oak and elm trees, rainwater harvesting, solar, enclosed sunroom and deck. Two approximately 300 sq. ft. bonus structures described in the supplied listing, including one with HVAC, water and 220V subpanel and another used as a massage/yoga/wellness studio with kitchenette, HVAC and water. Source lists SF-3-NP zoning; buyers should independently verify zoning and permitted uses. Asking price carried over from the supplied public listing; current availability and sale terms subject to confirmation.",
+    "catalogCopy": "A ranch-style home and 0.7-acre lot in Old South Austin.",
+    "circularCopy": "Old South Austin homestead, 0.7 acre, ranch home and two bonus structures."
   }
 };
 
@@ -146,12 +210,23 @@ for (const button of document.querySelectorAll('[data-open]')) {
       ? 'Availability subject to confirmation. Property photography supplied by the owner.'
       : current.cat === 'wanted'
         ? 'Seeking. Not an acquisition commitment. Illustration is not an actual vehicle.'
-        : 'Availability subject to confirmation. Illustration is not a photograph of the item.';
-    const image = document.createElement('img');
-    image.src = current.image || current.illustration;
-    image.className = current.image ? 'dialog-img' : 'dialog-art';
-    image.alt = current.image ? 'Original property photograph collage' : `Illustrative sketch of ${current.title}, not the actual item`;
-    $('#d-visual').replaceChildren(image);
+        : 'Availability subject to confirmation.' + (current.illustration ? ' Illustration is not a photograph of the item.' : '');
+    const visual = $('#d-visual');
+    visual.replaceChildren();
+    if (current.image || current.illustration) {
+      const image = document.createElement('img');
+      image.src = current.image || current.illustration;
+      image.className = current.image ? 'dialog-img' : 'dialog-art';
+      image.alt = current.image ? (current.imageAlt || 'Property photography supplied by the owner') : `Illustrative sketch of ${current.title}, not the actual item`;
+      visual.append(image);
+    }
+    const links = $('#d-links');
+    links.replaceChildren();
+    for (const source of current.links || []) {
+      const a = document.createElement('a');
+      a.href = source.url; a.textContent = source.label; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      links.append(a);
+    }
     $('#d-source').href = 'mailto:desk@ojas.net?subject=' + encodeURIComponent('Fleet Mgmt — ' + current.title);
     dialog.querySelector('textarea')?.remove();
     $('#copy').textContent = 'Copy listing';
@@ -198,7 +273,7 @@ function searchListings() {
     item.hidden = !matches;
     if (matches) count++;
   }
-  for (const id of ['residency', 'inventory', 'motoring', 'wanted']) {
+  for (const id of ['residency', 'property-sale', 'inventory', 'motoring', 'wanted']) {
     const section = document.getElementById(id);
     section.hidden = !section.querySelector('.ad[data-id]:not([hidden])');
   }
