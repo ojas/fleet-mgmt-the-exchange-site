@@ -75,9 +75,9 @@ const records = {
     "cat": "sell",
     "label": "FURNISHINGS / 03",
     "title": "Industrial coffee table",
-    "price": "$1,500",
+    "price": "$1,750",
     "desc": "Industrial-style occasional table.",
-    "details": "Asking $1,500. Dimensions, materials, condition and photographs not yet confirmed. Availability subject to confirmation.",
+    "details": "Asking $1,750. See the original Craigslist advertisement for additional product information. Availability subject to confirmation.",
     "art": "table",
     "illustration": "assets/table.svg"
   },
